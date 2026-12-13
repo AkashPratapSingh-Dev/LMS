@@ -72,9 +72,9 @@ const CourseCard = ({ course , isEnrolled } : CourseCardProps) => {
                     <span className="text-sm font-medium tabular-nums">${course.price}</span>
                 }
             </div>
-            <button className="btn-pill-primary">
+            <span className="btn-pill-primary">
               {isEnrolled ? (course.processPercentage === 100 ? "Completed" : "Continue") : "Details"}
-            </button>
+            </span>
         </div>
 
       </div>
